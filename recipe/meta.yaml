@@ -1,5 +1,5 @@
 {% set name = "foxes" %}
-{% set version = "1.10.1" %}
+{% set version = "1.10.2" %}
 {% set python_min = "3.10" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/FraunhoferIWES/foxes/archive/v{{ version }}.tar.gz
-  sha256: 1555615297f536736afe535408434ff08f933c75903d39cdccaedf6daab00b44
+  sha256: fe80e2ea49858783b766b575be0797f653a19f7d6007b52b71af208fdd8cf90e
 
 build:
   noarch: python
