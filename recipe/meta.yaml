@@ -1,6 +1,5 @@
 {% set name = "foxes" %}
 {% set version = "1.10.3" %}
-{% set python_min = "3.10" %}
 
 package:
   name: {{ name|lower }}
@@ -28,7 +27,7 @@ requirements:
   host:
     - python {{ python_min }}
     - pip
-    - setuptools >=84
+    - setuptools >=84.1.0
   run:
     - python >={{ python_min }}
     - matplotlib-base >=3.8
@@ -41,7 +40,7 @@ requirements:
     - h5py >=3.11.0
     - pyyaml >=6.0
     - tqdm >=4.66.3
-    - utm >=0.5
+    - utm >=0.8.1
 
 test:
   imports:
